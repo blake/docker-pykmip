@@ -1,0 +1,10 @@
+# Ignore everything in the repository by default
+*
+
+# Allow scripts directory and its contents
+!scripts/
+!scripts/**
+
+# Allow defaults directory and its contents
+!defaults/
+!defaults/**

@@ -1,0 +1,30 @@
+{
+  "default": {
+    "preset": {
+      "operation_policy": {
+        "CRYPTOGRAPHIC_OBJECT": {
+          "ACTIVATE": "ALLOW_ALL",
+          "CREATE": "ALLOW_ALL",
+          "CREATE_KEY_PAIR": "ALLOW_ALL",
+          "DECRYPT": "ALLOW_ALL",
+          "DERIVE_KEY": "ALLOW_ALL",
+          "DESTROY": "ALLOW_ALL",
+          "ENCRYPT": "ALLOW_ALL",
+          "GET": "ALLOW_ALL",
+          "GET_ATTRIBUTES": "ALLOW_ALL",
+          "GET_ATTRIBUTE_LIST": "ALLOW_ALL",
+          "LOCATE": "ALLOW_ALL",
+          "MAC": "ALLOW_ALL",
+          "QUERY": "ALLOW_ALL",
+          "REKEY": "ALLOW_ALL",
+          "REKEY_KEY_PAIR": "ALLOW_ALL",
+          "REGISTER": "ALLOW_ALL",
+          "REVOKE": "ALLOW_ALL",
+          "SET_ATTRIBUTE": "ALLOW_ALL",
+          "SIGN": "ALLOW_ALL",
+          "SIGNATURE_VERIFY": "ALLOW_ALL"
+        }
+      }
+    }
+  }
+}

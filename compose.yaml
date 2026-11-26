@@ -1,0 +1,44 @@
+---
+services:
+  pykmip:
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    container_name: pykmip
+    environment:
+      TZ: America/New_York
+      PUID: 1001
+      PGID: 1001
+      PYKMIP_SERVER_SANS: DNS:localhost,DNS:pykmip-server,DNS:pykmip-server.home.arpa,IP:127.0.0.1,IP:192.168.1.5
+    image: blakec/docker-pykmip:latest
+    ports:
+      - published: 5696
+        target: 5696
+        protocol: tcp
+    restart: unless-stopped
+    volumes:
+      - type: volume
+        source: pykmip-config
+        target: /etc/pykmip
+      - type: volume
+        source: pykmip-data
+        target: /var/lib/pykmip
+
+volumes:
+  pykmip-config:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /volume1/secure-data/docker/appdata/pykmip/config
+  pykmip-data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /volume1/secure-data/docker/appdata/pykmip/data
